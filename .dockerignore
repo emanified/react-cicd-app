@@ -7,3 +7,5 @@ Dockerfile
 .dockerignore
 README.md
 *.log
+.npm-cache
+Jenkinsfile
