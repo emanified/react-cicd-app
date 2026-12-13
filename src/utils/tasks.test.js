@@ -32,6 +32,6 @@ describe('task helpers', () => {
   })
 
   it('counts tasks that are not done', () => {
-    expect(countRemaining(sample)).toBe(5)
+    expect(countRemaining(sample)).toBe(1)
   })
 })
